@@ -1,0 +1,23 @@
+{
+    "ORD1001": {
+        "customer": "Rahul",
+        "product": "Laptop",
+        "price": 65000,
+        "status": "Shipped",
+        "delivery": "Tomorrow"
+    },
+    "ORD1002": {
+        "customer": "Priya",
+        "product": "Running Shoes",
+        "price": 2500,
+        "status": "Delivered",
+        "delivery": "Delivered yesterday"
+    },
+    "ORD1003": {
+        "customer": "Rahul",
+        "product": "Headphones",
+        "price": 1800,
+        "status": "Processing",
+        "delivery": "In 3 days"
+    }
+}
